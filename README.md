@@ -1,5 +1,5 @@
 # 🤖 CHATBOTH (Modern AI Chatbot Dashboard)
-CHATBOTH adalah proyek web aplikasi dashboard chatbot interaktif dan modern yang dibangun menggunakan framework Laravel. Aplikasi ini dilengkapi dengan antarmuka bertema terang (light-themed), desain glassmorphism modern, serta berbagai fitur interaktif canggih yang diintegrasikan langsung dengan **Groq API (Llama 3.3) untuk memberikan respon percakapan yang sangat cepat dan stabil.
+CHATBOTH adalah proyek web aplikasi dashboard chatbot interaktif dan modern yang dibangun menggunakan framework Laravel. Aplikasi ini dilengkapi dengan antarmuka bertema light-themed, desain glassmorphism modern, serta berbagai fitur interaktif canggih yang diintegrasikan langsung dengan Groq API (Llama 3.3) untuk memberikan respon percakapan yang sangat cepat dan stabil.
 
 ---
 
@@ -24,4 +24,4 @@ CHATBOTH adalah proyek web aplikasi dashboard chatbot interaktif dan modern yang
 ---
 
 ## 📜 Lisensi
-Proyek ini dikembangkan untuk kebutuhan personal dan portofolio. (Atau Anda bisa menambahkan jenis lisensi Anda di sini seperti MIT License).
+Proyek ini dikembangkan untuk kebutuhan personal dan portofolio.
